@@ -1,0 +1,26 @@
+﻿  zednad2.cpp
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(362,17): warning C4566: character represented by universal-character-name '\u2705' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(429,17): warning C4566: character represented by universal-character-name '\u2705' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(468,17): warning C4566: character represented by universal-character-name '\u26A0' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(468,17): warning C4566: character represented by universal-character-name '\uFE0F' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(486,17): warning C4566: character represented by universal-character-name '\u2705' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(524,17): warning C4566: character represented by universal-character-name '\u2705' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(692,17): warning C4566: character represented by universal-character-name '\u2550' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(694,17): warning C4566: character represented by universal-character-name '\u2550' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(750,17): warning C4566: character represented by universal-character-name '\u2705' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(776,17): warning C4566: character represented by universal-character-name '\u2550' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(780,17): warning C4566: character represented by universal-character-name '\u2550' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(848,17): warning C4566: character represented by universal-character-name '\u2705' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(936,17): warning C4566: character represented by universal-character-name '\u2705' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(955,21): warning C4566: character represented by universal-character-name '\U0001F4CA' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(957,21): warning C4566: character represented by universal-character-name '\U0001F4CA' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(958,21): warning C4566: character represented by universal-character-name '\U0001F4CA' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(960,21): warning C4566: character represented by universal-character-name '\U0001F4CA' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(963,21): warning C4566: character represented by universal-character-name '\U0001F4CA' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(965,21): warning C4566: character represented by universal-character-name '\U0001F4CA' cannot be represented in the current code page (1252)
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(557,20): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(778,20): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(956,24): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(959,24): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Mohammad\source\repos\queue\zednad2\zednad2.cpp(1219,25): warning C4566: character represented by universal-character-name '\u2705' cannot be represented in the current code page (1252)
+  zednad2.vcxproj -> C:\Users\Mohammad\source\repos\queue\x64\Debug\zednad2.exe
